@@ -18,6 +18,7 @@ Source: <https://cloro.dev/docs/guides/providers> and <https://cloro.dev/docs/gu
 | Gemini | 4 | +2 for `state` |
 | Google AI Mode | 4 | None |
 | Bing AI Mode | 4 | +2 for `state` |
+| Meta AI | 4 | +2 for `state` |
 | Google Search | 3 | +2 once for `include.aioverview` and/or `include.paaAioverview`. +2 for each page after the first (up to 10 pages) |
 | Bing Search | 3 | +2 once for `include.aioverview`. +2 for each page after the first (up to 10 pages) |
 | Google News | 3 | +2 for each page after the first (up to 10 pages) |
