@@ -33,6 +33,7 @@ Generic MCP config:
 | `scrape_gemini` | `POST /v1/monitor/gemini` |
 | `scrape_google_ai_mode` | `POST /v1/monitor/aimode` |
 | `scrape_bing_aimode` | `POST /v1/monitor/bing/aimode` |
+| `scrape_meta_ai` | `POST /v1/monitor/meta-ai` |
 | `scrape_google` | `POST /v1/monitor/google` (set `include.aioverview` for the AI Overview) |
 | `scrape_bing` | `POST /v1/monitor/bing` (set `include.aioverview` for the AI Overview) |
 | `scrape_google_news` | `POST /v1/monitor/google/news` |

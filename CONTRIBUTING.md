@@ -16,7 +16,7 @@ Commit directly to `main`. This repo needs no branch and no pull request. CI run
 1. Each fact comes from the cloro docs (<https://cloro.dev/docs>) or the OpenAPI spec. When a skill and the API reference do not agree, the API reference is correct. Change the skill.
 2. Write credit counts exactly. Do not round them. Prices in USD go on the pricing page, not here, because they change.
 3. Do not name rival vendors.
-4. Do not claim a surface that cloro does not sell. Grok, Perplexity and Copilot are discontinued (`MODEL_UNAVAILABLE`). Claude, DeepSeek and Meta AI are not supported. Bing Search and Bing AI Mode are supported.
+4. Do not claim a surface that cloro does not sell. Grok, Perplexity and Copilot are discontinued (`MODEL_UNAVAILABLE`). Claude and DeepSeek are not supported. Bing Search, Bing AI Mode and Meta AI are supported.
 5. Each `SKILL.md` stays under 200 lines. Move long tables to `references/`.
 6. The `description` says when to use the skill, in the words a user types, and which skill to use for nearby tasks.
 7. Never commit an API key. In every file, write `YOUR_API_KEY`. Do not write an environment variable for the key: the claude.ai directory refuses a plugin whose files read a credential from the machine (MCP_FORWARDS_CREDENTIAL_ENV, v0.1.4, 2026-11-26).
