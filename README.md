@@ -22,7 +22,7 @@ npx skills add cloro-dev/skills
 
 To add one skill, add `--skill <name>`, for example `--skill chatgpt`. Without Node.js, clone this repo and copy the folders under `skills/` into the folder where your agent reads skills.
 
-Then get an API key from the [dashboard](https://dashboard.cloro.dev) and set it as `CLORO_API_KEY`. The free tier gives 500 credits each month and 1 concurrent request, with access to all endpoints. No card is necessary.
+Then get an API key from the [dashboard](https://dashboard.cloro.dev) and set it as `CLORO_API_KEY`. The free tier gives up to 3,000 free credits each month and 1 concurrent request, with access to all endpoints. No card is necessary.
 
 For an agent that calls tools at run time, also connect the [cloro MCP server](https://github.com/cloro-dev/mcp-server) at `https://mcp.cloro.dev/mcp`. The skills tell the agent which tool to call and how to read the result.
 

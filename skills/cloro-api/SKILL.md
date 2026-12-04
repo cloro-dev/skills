@@ -37,7 +37,7 @@ curl -X POST "https://api.cloro.dev/v1/monitor/chatgpt" \
   -d '{"prompt": "best crm for startups", "country": "US"}'
 ```
 
-If the user has no key, send them to <https://dashboard.cloro.dev>. The free tier gives 500 credits each month and 1 concurrent request. No card is necessary. There is no test key or sandbox: every key calls production.
+If the user has no key, send them to <https://dashboard.cloro.dev>. The free tier gives up to 3,000 free credits each month and 1 concurrent request. No card is necessary. There is no test key or sandbox: every key calls production.
 
 ## Step 2: pick the interface
 
