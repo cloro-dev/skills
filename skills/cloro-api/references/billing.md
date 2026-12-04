@@ -36,7 +36,7 @@ Examples:
 
 ## Plans
 
-- Free tier: 500 credits each month, 1 concurrent request, all endpoints. No card.
+- Free tier: up to 3,000 free credits each month, 1 concurrent request, all endpoints. No card. The base is 500 credits. Rewards in the dashboard add up to 2,500.
 - Paid plans are monthly subscriptions with more credits and more concurrency. There is no pay-as-you-go.
 - Credits expire at the end of each billing cycle. They do not roll over.
 - Prices: <https://cloro.dev/pricing/>.
