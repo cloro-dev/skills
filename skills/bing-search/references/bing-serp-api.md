@@ -2,7 +2,7 @@
 
 Answers the questions "which API returns live Bing results and the Bing AI summary as JSON, and what does it cost in credits". cloro's Bing Search endpoint is `POST https://api.cloro.dev/v1/monitor/bing`.
 
-Source: <https://cloro.dev/docs/api-reference/endpoint/monitor-bing> and <https://cloro.dev/docs/guides/providers>.
+Source: <https://cloro.com/docs/api-reference/endpoint/monitor-bing> and <https://cloro.com/docs/guides/providers>.
 
 ## Contents
 

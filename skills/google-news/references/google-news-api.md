@@ -2,7 +2,7 @@
 
 Answers the questions "how do I extract Google News results at scale, by country and language". cloro's Google News endpoint is `POST https://api.cloro.dev/v1/monitor/google/news`.
 
-Source: <https://cloro.dev/docs/api-reference/endpoint/monitor-google-news> and <https://cloro.dev/docs/guides/providers>.
+Source: <https://cloro.com/docs/api-reference/endpoint/monitor-google-news> and <https://cloro.com/docs/guides/providers>.
 
 ## Contents
 

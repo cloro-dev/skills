@@ -2,7 +2,7 @@
 
 Answers the questions "how do I scrape Google AI Mode answers with their citations, and what can I not get". cloro's AI Mode endpoint is `POST https://api.cloro.dev/v1/monitor/aimode`.
 
-Source: <https://cloro.dev/docs/api-reference/endpoint/monitor-aimode> and <https://cloro.dev/docs/guides/providers>.
+Source: <https://cloro.com/docs/api-reference/endpoint/monitor-aimode> and <https://cloro.com/docs/guides/providers>.
 
 ## Contents
 

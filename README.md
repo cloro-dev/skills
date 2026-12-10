@@ -1,6 +1,6 @@
 # cloro skills
 
-Agent skills for the [cloro API](https://cloro.dev). With them, any coding agent can get the answers that ChatGPT, Gemini, Google AI Mode, Bing AI Mode and Google AI Overview give, and the Google Search, Google News and Bing Search results, as structured JSON. The agent can track a brand in AI answers, track Google rankings and collect AI answers at volume.
+Agent skills for the [cloro API](https://cloro.com). With them, any coding agent can get the answers that ChatGPT, Gemini, Google AI Mode, Bing AI Mode and Google AI Overview give, and the Google Search, Google News and Bing Search results, as structured JSON. The agent can track a brand in AI answers, track Google rankings and collect AI answers at volume.
 
 A skill is a folder with a `SKILL.md` file and, where necessary, reference files. Any agent that reads `SKILL.md` files can use these skills: Claude Code, Codex, Cursor and others.
 
@@ -22,7 +22,7 @@ npx skills add cloro-dev/skills
 
 To add one skill, add `--skill <name>`, for example `--skill chatgpt`. Without Node.js, clone this repo and copy the folders under `skills/` into the folder where your agent reads skills.
 
-Then get an API key from the [dashboard](https://dashboard.cloro.dev) and set it as `CLORO_API_KEY`. The free tier gives up to 3,000 free credits each month and 1 concurrent request, with access to all endpoints. No card is necessary.
+Then get an API key from the [dashboard](https://dashboard.cloro.com) and set it as `CLORO_API_KEY`. The free tier gives up to 3,000 free credits each month and 1 concurrent request, with access to all endpoints. No card is necessary.
 
 For an agent that calls tools at run time, also connect the [cloro MCP server](https://github.com/cloro-dev/mcp-server) at `https://mcp.cloro.dev/mcp`. The skills tell the agent which tool to call and how to read the result.
 
@@ -60,12 +60,12 @@ The skills and the plugin send data to two cloro services only:
 
 The `deep-research` skill also tells the agent to read the result pages with its own fetch tool. Those requests go to the sites in the results, not to cloro.
 
-cloro deletes finished async tasks about 24 hours after creation. See the [privacy policy](https://cloro.dev/privacy/), the [Data Protection Agreement](https://cloro.dev/dpa/) and the [terms](https://cloro.dev/terms/).
+cloro deletes finished async tasks about 24 hours after creation. See the [privacy policy](https://cloro.com/privacy/), the [Data Protection Agreement](https://cloro.com/dpa/) and the [terms](https://cloro.com/terms/).
 
 ## Links
 
-- [API reference](https://cloro.dev/docs/api-reference/introduction)
-- [Pricing](https://cloro.dev/pricing/)
+- [API reference](https://cloro.com/docs/api-reference/introduction)
+- [Pricing](https://cloro.com/pricing/)
 - [MCP server](https://github.com/cloro-dev/mcp-server)
 - [Python SDK](https://github.com/cloro-dev/cloro-python), [TypeScript SDK](https://github.com/cloro-dev/cloro-node)
 - [geo-tracker](https://github.com/cloro-dev/geo-tracker): a scheduled AI visibility tracker that stores answers in your Postgres

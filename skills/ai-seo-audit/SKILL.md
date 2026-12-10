@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: cloro
   version: "0.2.0"
-  docs: "https://cloro.dev/docs"
+  docs: "https://cloro.com/docs"
 ---
 
 # AI SEO audit

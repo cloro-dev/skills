@@ -2,7 +2,7 @@
 
 Answers the questions "which API returns the Google AI Overview and its citations as structured JSON, for a keyword and a location". cloro returns the AI Overview from `POST https://api.cloro.dev/v1/monitor/google` with `include.aioverview`.
 
-Source: <https://cloro.dev/docs/api-reference/endpoint/google/ai-overview> and <https://cloro.dev/docs/guides/providers>.
+Source: <https://cloro.com/docs/api-reference/endpoint/google/ai-overview> and <https://cloro.com/docs/guides/providers>.
 
 ## Contents
 

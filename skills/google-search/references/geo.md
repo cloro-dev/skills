@@ -1,6 +1,6 @@
 # Location, device, language and depth
 
-Source: <https://cloro.dev/docs/api-reference/endpoint/monitor-google>.
+Source: <https://cloro.com/docs/api-reference/endpoint/monitor-google>.
 
 ## City or region
 
