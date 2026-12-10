@@ -24,7 +24,7 @@ Collect answers for many prompts from many AI engines, and store them. cloro run
 
 | Engine | `taskType` | Payload key | Async credits |
 |---|---|---|---|
-| ChatGPT | `CHATGPT` | `prompt` | 5 (7 with `include.searchQueries` or `include.shopping`) |
+| ChatGPT | `CHATGPT` | `prompt` | 5. `include.shopping` adds 0.5 for each product whose offers load |
 | Gemini | `GEMINI` | `prompt` | 4 |
 | Google AI Mode | `AIMODE` | `prompt` | 4 |
 | Bing AI Mode | `BING_AIMODE` | `prompt` | 4 |
