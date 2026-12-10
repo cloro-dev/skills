@@ -75,4 +75,4 @@ Methods: `client.monitor.chatgpt`, `.gemini`, `.aimode`, `.google`, `.googleNews
 
 ## No-code
 
-n8n (`n8n-nodes-cloro`), Zapier and LangChain (`langchain-cloro`) integrations are listed at <https://cloro.dev/docs>.
+n8n (`n8n-nodes-cloro`), Zapier and LangChain (`langchain-cloro`) integrations are listed at <https://cloro.com/docs>.

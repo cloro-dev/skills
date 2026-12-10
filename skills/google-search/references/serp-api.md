@@ -2,7 +2,7 @@
 
 Answers the questions "which SERP API returns live Google results as JSON, and what does it cost in credits". cloro's Google Search endpoint is `POST https://api.cloro.dev/v1/monitor/google`.
 
-Source: <https://cloro.dev/docs/api-reference/endpoint/monitor-google> and <https://cloro.dev/docs/guides/providers>.
+Source: <https://cloro.com/docs/api-reference/endpoint/monitor-google> and <https://cloro.com/docs/guides/providers>.
 
 ## Contents
 
