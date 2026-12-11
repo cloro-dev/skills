@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: cloro
   version: "0.1.0"
-  docs: "https://cloro.dev/docs/guides/making-requests/async"
+  docs: "https://cloro.com/docs/guides/making-requests/async"
 ---
 
 # LLM answer monitoring
