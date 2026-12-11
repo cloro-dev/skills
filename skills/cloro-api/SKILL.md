@@ -79,7 +79,7 @@ Your client must still handle these:
 | Status | Code | Do this |
 |---|---|---|
 | `400` | `VALIDATION_ERROR` | Fix the field that the message names. Do not retry |
-| `400` | `MODEL_UNAVAILABLE` | The surface is not available. Do not retry in a loop. Check <https://status.cloro.dev> |
+| `400` | `MODEL_UNAVAILABLE` | The surface is not available. Do not retry in a loop. Check <https://status.cloro.com> |
 | `401` | `MISSING_API_KEY`, `INVALID_API_KEY_FORMAT`, `INVALID_OR_EXPIRED_API_KEY` | Send exactly `Authorization: Bearer <key>`. A lowercase `bearer` counts as no key |
 | `403` | `INSUFFICIENT_CREDITS` | Stop. Tell the user to add credits |
 | `429` | `RATE_LIMIT_EXCEEDED` | More than 1,000 requests per second to one endpoint. Wait one second |
