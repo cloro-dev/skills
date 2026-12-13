@@ -50,9 +50,9 @@ A short answer with no sources can be a refusal or a notice from ChatGPT. Retry 
 | Request | Credits, async | Credits, sync |
 |---|---|---|
 | Answer with web search | 5 | 7 |
-| With any of `shopping`, `searchQueries`, `ads`, `rawResponse` | 7 | 9 |
-| `include.productDetails` | +2 more | +2 more |
+| `include.shopping` | +0.5 for each product whose offers load | +0.5 for each product whose offers load |
+| `include.productDetails` | +2 | +2 |
 | `state` (a US state) | +2 | +2 |
 | Each prompt after the first in a conversation | +1 | +1 |
 
-The four add-ons cost +2 once in total, however many you send.
+`include.searchQueries`, `include.ads` and `include.rawResponse` are free. An answer with no products costs nothing extra for `include.shopping`. A charge can be a decimal, for example 7.5.

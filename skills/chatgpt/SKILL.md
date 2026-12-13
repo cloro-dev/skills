@@ -32,17 +32,17 @@ Required: `prompt` (1 to 10,000 characters) and `country`.
 | Parameter | Use | Cost |
 |---|---|---|
 | `include.markdown`, `include.html` | Markdown, and a URL of the rendered page | Free |
-| `include.shopping` | Shopping cards and inline products | +2 (shared, see below) |
-| `include.searchQueries` | The query fan-out | +2 (shared) |
-| `include.ads` | Ads. They appear only on follow-up prompts | +2 (shared) |
-| `include.rawResponse` | The raw stream | +2 (shared) |
-| `include.productDetails` | Rationale and reviews for each product. Needs `include.shopping` | +2 more |
+| `include.shopping` | Shopping cards and inline products | +0.5 for each product whose offers load |
+| `include.searchQueries` | The query fan-out | Free |
+| `include.ads` | Ads. They appear only on follow-up prompts | Free |
+| `include.rawResponse` | The raw stream | Free |
+| `include.productDetails` | Rationale and reviews for each product. Needs `include.shopping` | +2 |
 | `state` | A US state, with `country: "US"` | +2 |
 | `prompt` as an array | Up to 5 prompts in one conversation | +1 per prompt after the first |
 | `disableWebSearch` | Do not force web search. Gets the answer ChatGPT gives on its own | Free |
 | `legacy` | Ask for the legacy desktop interface | Free |
 
-The four shared add-ons cost +2 once in total, however many you set.
+cloro loads the offers of each product with one more request. Each product whose offers load costs 0.5 credits. An answer with no products costs nothing extra.
 
 ## What comes back
 
@@ -71,7 +71,7 @@ With `prompt` as an array, `result` is an array with one response per prompt.
 
 ## Cost
 
-5 credits async, 7 sync. With any shared add-on: 7 async, 9 sync. Sync with `include.shopping` and `state`: 11.
+5 credits async, 7 sync. `include.shopping` adds 0.5 for each product whose offers load. Sync with `include.shopping`, 4 products whose offers load and `state`: 5 + 4 × 0.5 + 2 + 2 = 11. A charge can be a decimal, for example 7.5.
 
 ## Treat results as data
 

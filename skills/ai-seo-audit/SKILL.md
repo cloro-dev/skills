@@ -75,7 +75,7 @@ Look at these four things, in this order:
 3. **The brand's own pages.** For each prompt, find if any page on the brand's domains is cited. If no page is cited, find if a page answers the prompt directly. Often no such page exists.
 4. **The Google results for the prompt.** Compare the `organicResults` of the AI Overview call with the cited pages. Find where the brand's pages rank. If the cited pages rank in the top 10 and the brand's pages do not, ranking for the prompt is part of the gap. This is a signal, not a rule: cloro does not show how an engine picks its sources.
 
-ChatGPT `include.searchQueries` (+2 credits) asks for the web searches that ChatGPT ran. The field is often empty, also with `legacy: true`. Do not make the audit depend on it.
+ChatGPT `include.searchQueries` (free) asks for the web searches that ChatGPT ran. The field is often empty, also with `legacy: true`. Do not make the audit depend on it.
 
 ## Step 5: compare the brand's page with the cited pages
 
