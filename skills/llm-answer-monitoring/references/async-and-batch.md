@@ -1,6 +1,6 @@
 # Async tasks, batches and webhooks
 
-Source: <https://cloro.dev/docs/guides/making-requests/async>, <https://cloro.dev/docs/api-reference/endpoint/create-batch-tasks>, <https://cloro.dev/docs/guides/webhooks>.
+Source: <https://cloro.com/docs/guides/making-requests/async>, <https://cloro.com/docs/api-reference/endpoint/create-batch-tasks>, <https://cloro.com/docs/guides/webhooks>.
 
 ## Endpoints
 
@@ -72,7 +72,7 @@ Reply with any `2xx`. Anything else is a failed delivery. cloro retries up to 5 
 
 ## Webhook signatures
 
-Signing is opt-in. Turn it on at <https://dashboard.cloro.dev/webhooks>. The secret starts with `whsec_` and is shown once.
+Signing is opt-in. Turn it on at <https://dashboard.cloro.com/webhooks>. The secret starts with `whsec_` and is shown once.
 
 Each signed delivery has `X-Cloro-Timestamp`, `X-Cloro-Signature` (`v1=<hex>`) and `X-Cloro-Webhook-Id`. To verify:
 

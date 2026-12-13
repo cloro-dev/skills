@@ -2,7 +2,7 @@
 
 Answers the questions "is there an API for Bing's Copilot answers with their sources". cloro's Bing AI Mode endpoint is `POST https://api.cloro.dev/v1/monitor/bing/aimode`.
 
-Source: <https://cloro.dev/docs/api-reference/endpoint/monitor-bing-aimode>.
+Source: <https://cloro.com/docs/api-reference/endpoint/monitor-bing-aimode>.
 
 ## Contents
 

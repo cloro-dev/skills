@@ -1,6 +1,6 @@
 # Errors, retries and limits
 
-Source: <https://cloro.dev/docs/guides/error-handling> and <https://cloro.dev/docs/guides/concurrency>.
+Source: <https://cloro.com/docs/guides/error-handling> and <https://cloro.com/docs/guides/concurrency>.
 
 ## Error shape
 

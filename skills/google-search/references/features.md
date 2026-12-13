@@ -1,6 +1,6 @@
 # SERP features
 
-Source: <https://cloro.dev/docs/api-reference/endpoint/monitor-google> and its sub-pages. The OpenAPI schema lists every field.
+Source: <https://cloro.com/docs/api-reference/endpoint/monitor-google> and its sub-pages. The OpenAPI schema lists every field.
 
 All features below are in the base price. A feature that Google did not show is absent from `result`.
 

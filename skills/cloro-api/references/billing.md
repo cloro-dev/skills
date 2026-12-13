@@ -1,6 +1,6 @@
 # Billing and credits
 
-Source: <https://cloro.dev/docs/guides/providers> and <https://cloro.dev/docs/guides/billing>. If a number here does not agree with the docs, the docs are correct.
+Source: <https://cloro.com/docs/guides/providers> and <https://cloro.com/docs/guides/billing>. If a number here does not agree with the docs, the docs are correct.
 
 ## When cloro charges
 
@@ -39,7 +39,7 @@ Examples:
 - Free tier: up to 3,000 free credits each month, 1 concurrent request, all endpoints. No card. The base is 500 credits. Rewards in the dashboard add up to 2,500.
 - Paid plans are monthly subscriptions with more credits and more concurrency. There is no pay-as-you-go.
 - Credits expire at the end of each billing cycle. They do not roll over.
-- Prices: <https://cloro.dev/pricing/>.
+- Prices: <https://cloro.com/pricing/>.
 
 ## Balance
 

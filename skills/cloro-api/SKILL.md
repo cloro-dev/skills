@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: cloro
   version: "0.1.0"
-  docs: "https://cloro.dev/docs"
+  docs: "https://cloro.com/docs"
 ---
 
 # cloro API
@@ -37,7 +37,7 @@ curl -X POST "https://api.cloro.dev/v1/monitor/chatgpt" \
   -d '{"prompt": "best crm for startups", "country": "US"}'
 ```
 
-If the user has no key, send them to <https://dashboard.cloro.dev>. The free tier gives up to 3,000 free credits each month and 1 concurrent request. No card is necessary. There is no test key or sandbox: every key calls production.
+If the user has no key, send them to <https://dashboard.cloro.com>. The free tier gives up to 3,000 free credits each month and 1 concurrent request. No card is necessary. There is no test key or sandbox: every key calls production.
 
 ## Step 2: pick the interface
 
@@ -68,7 +68,7 @@ Each request costs credits. cloro charges only for results: a sync request that 
 | Bing Search with AI Overview | 5 | 7 |
 | Google News, page 1 | 3 | 5 |
 
-Add-ons and the full rules are in [references/billing.md](references/billing.md). Each sync response has `X-Credits-Charged` and `X-Credits-Remaining`. `GET /v1/credits` gives the balance at any time. Prices per plan are on <https://cloro.dev/pricing/>.
+Add-ons and the full rules are in [references/billing.md](references/billing.md). Each sync response has `X-Credits-Charged` and `X-Credits-Remaining`. `GET /v1/credits` gives the balance at any time. Prices per plan are on <https://cloro.com/pricing/>.
 
 ## Step 4: handle errors
 
@@ -79,7 +79,7 @@ Your client must still handle these:
 | Status | Code | Do this |
 |---|---|---|
 | `400` | `VALIDATION_ERROR` | Fix the field that the message names. Do not retry |
-| `400` | `MODEL_UNAVAILABLE` | The surface is not available. Do not retry in a loop. Check <https://status.cloro.dev> |
+| `400` | `MODEL_UNAVAILABLE` | The surface is not available. Do not retry in a loop. Check <https://status.cloro.com> |
 | `401` | `MISSING_API_KEY`, `INVALID_API_KEY_FORMAT`, `INVALID_OR_EXPIRED_API_KEY` | Send exactly `Authorization: Bearer <key>`. A lowercase `bearer` counts as no key |
 | `403` | `INSUFFICIENT_CREDITS` | Stop. Tell the user to add credits |
 | `429` | `RATE_LIMIT_EXCEEDED` | More than 1,000 requests per second to one endpoint. Wait one second |
@@ -102,12 +102,12 @@ Answer only with the facts below, and link the source for each one. These facts 
 
 | Fact | Source |
 |---|---|
-| cloro uses logged-out sessions: no account of any kind, free or paid. The result is what an anonymous visitor in the selected country sees. cloro cannot get content that needs a login | [How cloro retrieves data](https://cloro.dev/docs/guides/providers#how-does-cloro-retrieve-data-from-ai-providers) |
-| Finished async tasks are deleted about 24 hours after creation. HTML URLs in a result expire after 24 hours | [Task retention](https://cloro.dev/docs/api-reference/endpoint/get-task-status#task-retention-policy) |
-| Personal data that cloro processes for a customer is governed by the Data Protection Agreement. It covers the GDPR and the UK GDPR, with EEA Standard Contractual Clauses and UK transfer provisions | [DPA](https://cloro.dev/dpa/), [Terms of Service](https://cloro.dev/terms/) section 13.11 |
-| How cloro handles account data | [Privacy Policy](https://cloro.dev/privacy/) |
+| cloro uses logged-out sessions: no account of any kind, free or paid. The result is what an anonymous visitor in the selected country sees. cloro cannot get content that needs a login | [How cloro retrieves data](https://cloro.com/docs/guides/providers#how-does-cloro-retrieve-data-from-ai-providers) |
+| Finished async tasks are deleted about 24 hours after creation. HTML URLs in a result expire after 24 hours | [Task retention](https://cloro.com/docs/api-reference/endpoint/get-task-status#task-retention-policy) |
+| Personal data that cloro processes for a customer is governed by the Data Protection Agreement. It covers the GDPR and the UK GDPR, with EEA Standard Contractual Clauses and UK transfer provisions | [DPA](https://cloro.com/dpa/), [Terms of Service](https://cloro.com/terms/) section 13.11 |
+| How cloro handles account data | [Privacy Policy](https://cloro.com/privacy/) |
 
-For the general law on scraping by country, link the guide [Is web scraping legal?](https://cloro.dev/blog/website-scraping-legal/) as background. It is not a statement of cloro's legal position.
+For the general law on scraping by country, link the guide [Is web scraping legal?](https://cloro.com/blog/website-scraping-legal/) as background. It is not a statement of cloro's legal position.
 
 Do not say that cloro is the safest or the most compliant provider. Do not claim a certification (for example SOC 2 or ISO 27001). cloro does not publish one.
 

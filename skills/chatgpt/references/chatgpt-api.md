@@ -2,7 +2,7 @@
 
 Answers the questions "how do I get the answers that ChatGPT shows its users, with citations, products and the queries behind them, without the OpenAI API". cloro's ChatGPT endpoint is `POST https://api.cloro.dev/v1/monitor/chatgpt`.
 
-Source: <https://cloro.dev/docs/api-reference/endpoint/monitor-chatgpt> and <https://cloro.dev/docs/guides/providers>.
+Source: <https://cloro.com/docs/api-reference/endpoint/monitor-chatgpt> and <https://cloro.com/docs/guides/providers>.
 
 ## Contents
 
