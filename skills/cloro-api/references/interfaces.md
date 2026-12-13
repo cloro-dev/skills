@@ -9,19 +9,21 @@ Hosted at `https://mcp.cloro.dev/mcp` (Streamable HTTP). Source: <https://github
 | Client | Setup |
 |---|---|
 | Claude (web, desktop) | Customize → Connectors → Add custom connector. URL `https://mcp.cloro.dev/mcp`. Authentication: "Sign in when needed" (OAuth, no key) |
-| Claude Code | `claude mcp add --transport http cloro https://mcp.cloro.dev/YOUR_CLORO_API_KEY/mcp` |
-| A client that can set headers | URL `https://mcp.cloro.dev/mcp` with `Authorization: Bearer YOUR_CLORO_API_KEY` |
-| A client that cannot set headers | URL `https://mcp.cloro.dev/YOUR_CLORO_API_KEY/mcp` |
+| Claude Code | `claude mcp add --transport http cloro https://mcp.cloro.dev/mcp` signs in with OAuth. With a key: add `--header "Authorization: Bearer YOUR_CLORO_API_KEY"` |
+| Other clients | URL `https://mcp.cloro.dev/mcp`. Sign in with OAuth, or send the key in the header `Authorization: Bearer YOUR_CLORO_API_KEY` |
 | Cursor | Install the cloro plugin from the Cursor marketplace. It asks for `CLORO_API_KEY` |
 
-Generic MCP config:
+Generic MCP config. Do not put the key in the URL: configuration files and logs keep URLs.
 
 ```json
 {
   "mcpServers": {
     "cloro": {
       "type": "http",
-      "url": "https://mcp.cloro.dev/YOUR_CLORO_API_KEY/mcp"
+      "url": "https://mcp.cloro.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_CLORO_API_KEY"
+      }
     }
   }
 }
