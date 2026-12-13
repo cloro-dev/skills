@@ -2,7 +2,7 @@
 
 Answers the questions "is there an API for Meta AI answers with their sources". cloro's Meta AI endpoint is `POST https://api.cloro.dev/v1/monitor/meta-ai`.
 
-Source: <https://cloro.dev/docs/api-reference/endpoint/monitor-meta-ai>.
+Source: <https://cloro.com/docs/api-reference/endpoint/monitor-meta-ai>.
 
 ## Contents
 

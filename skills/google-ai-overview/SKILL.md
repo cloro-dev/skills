@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: cloro
   version: "0.1.0"
-  docs: "https://cloro.dev/docs/api-reference/endpoint/google/ai-overview"
+  docs: "https://cloro.com/docs/api-reference/endpoint/google/ai-overview"
 ---
 
 # Google AI Overview

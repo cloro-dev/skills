@@ -2,7 +2,7 @@
 
 Answers the questions "how do I scrape Gemini's answers and the sources behind them, as structured JSON". cloro's Gemini endpoint is `POST https://api.cloro.dev/v1/monitor/gemini`.
 
-Source: <https://cloro.dev/docs/api-reference/endpoint/monitor-gemini> and <https://cloro.dev/docs/guides/providers>.
+Source: <https://cloro.com/docs/api-reference/endpoint/monitor-gemini> and <https://cloro.com/docs/guides/providers>.
 
 ## Contents
 

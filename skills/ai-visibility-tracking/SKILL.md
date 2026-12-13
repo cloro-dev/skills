@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: cloro
   version: "0.1.0"
-  docs: "https://cloro.dev/docs"
+  docs: "https://cloro.com/docs"
 ---
 
 # AI visibility tracking

@@ -1,6 +1,6 @@
 # Billing and credits
 
-Source: <https://cloro.dev/docs/guides/providers> and <https://cloro.dev/docs/guides/billing>. If a number here does not agree with the docs, the docs are correct.
+Source: <https://cloro.com/docs/guides/providers> and <https://cloro.com/docs/guides/billing>. If a number here does not agree with the docs, the docs are correct.
 
 ## When cloro charges
 
@@ -14,7 +14,7 @@ Source: <https://cloro.dev/docs/guides/providers> and <https://cloro.dev/docs/gu
 
 | Surface | Base | Add-ons |
 |---|---|---|
-| ChatGPT | 5 | +2 once for any of `include.rawResponse`, `include.searchQueries`, `include.ads`, `include.shopping`. +2 more for `include.productDetails`. +1 for each prompt after the first in a multi-turn request. +2 for `state` |
+| ChatGPT | 5 | +0.5 for each product whose offers load with `include.shopping`. +2 for `include.productDetails`. +1 for each prompt after the first in a multi-turn request. +2 for `state`. `include.rawResponse`, `include.searchQueries` and `include.ads` are free |
 | Gemini | 4 | +2 for `state` |
 | Google AI Mode | 4 | None |
 | Bing AI Mode | 4 | +2 for `state` |
@@ -31,16 +31,16 @@ Examples:
 
 - Google Search, 3 pages with AI Overview: 3 + 2 + 2 + 2 = 9 credits async.
 - Google Search, 10 pages with AI Overview: 23 credits async.
-- Sync ChatGPT with `include.shopping` and `state`: 5 + 2 + 2 + 2 = 11 credits.
+- Sync ChatGPT with `include.shopping`, 4 products whose offers load and `state`: 5 + 4 × 0.5 + 2 + 2 = 11 credits. With no products: 5 + 2 + 2 = 9 credits.
 
-`include.html` and `include.markdown` are free on all surfaces. Read `X-Credits-Charged` (sync) or `creditsCharged` (async) for the exact charge.
+`include.html` and `include.markdown` are free on all surfaces. A charge can be a decimal, for example 7.5 credits. Read `X-Credits-Charged` (sync) or `creditsCharged` (async) for the exact charge.
 
 ## Plans
 
-- Free tier: 500 credits each month, 1 concurrent request, all endpoints. No card.
+- Free tier: up to 3,000 free credits each month, 1 concurrent request, all endpoints. No card. The base is 500 credits. Rewards in the dashboard add up to 2,500.
 - Paid plans are monthly subscriptions with more credits and more concurrency. There is no pay-as-you-go.
 - Credits expire at the end of each billing cycle. They do not roll over.
-- Prices: <https://cloro.dev/pricing/>.
+- Prices: <https://cloro.com/pricing/>.
 
 ## Balance
 
