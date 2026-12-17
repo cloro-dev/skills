@@ -28,7 +28,9 @@ Yes. Send `location` in Google's canonical format, for example `"New York,New Yo
 
 ## How does cloro return 100 results after Google removed `num=100`?
 
-Send `pages` from 1 to 10. Each page has 10 results, and all pages come back in one response. Do not send `num`.
+Send `pages` from 1 to 3 on any device. Each page has 10 results, and all pages come back in one response. Do not send `num`.
+
+Since 16 December 2026, Google asks for sign-in on page 4 and later, so a request past result 30 returns `400`. For up to 10 pages (100 results), send a phone `device` (`mobile`, `ios` or `android`) with `infiniteScroll: true`. cloro loads the next pages below page 1, as Google's phone page does when you press "More search results". The response is one page: every result has `page` 1 and `position` counts on from 1. It costs the same as the same number of `pages`. Desktop stops at 3 pages.
 
 ## Can cloro handle high volume without blocks?
 
@@ -38,7 +40,7 @@ cloro runs its own proxies and retries a failed attempt automatically, up to 5 a
 
 | Error | Cause | Action |
 |---|---|---|
-| `400 VALIDATION_ERROR` | `location` and `uule` together, or a country Google Search does not serve | Fix the request. Check `GET /v1/countries?model=google`. Do not retry the same body |
+| `400 VALIDATION_ERROR` | `location` and `uule` together, a country Google Search does not serve, a request past result 30 without `infiniteScroll`, or `infiniteScroll` with `device: "desktop"` | Fix the request. Check `GET /v1/countries?model=google`. Do not retry the same body |
 | `429 CONCURRENCY_LIMIT_EXCEEDED` | All plan slots are busy | Wait for a slot, or move the work to async |
 | `403 INSUFFICIENT_CREDITS` | The balance does not cover the request | Stop and tell the user |
 
@@ -52,6 +54,6 @@ cloro charges only a request that returns `200` (sync) or reaches `COMPLETED` (a
 |---|---|---|
 | Page 1 | 3 | 5 |
 | Each extra page | +2 | +2 |
-| 10 pages (100 results) | 21 | 23 |
+| 10 pages (100 results, on a phone with `infiniteScroll`) | 21 | 23 |
 | AI Overview add-on | +2 once | +2 once |
 | `include.html` | 0 | 0 |

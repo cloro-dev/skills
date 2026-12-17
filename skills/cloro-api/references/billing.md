@@ -19,7 +19,7 @@ Source: <https://cloro.com/docs/guides/providers> and <https://cloro.com/docs/gu
 | Google AI Mode | 4 | None |
 | Bing AI Mode | 4 | +2 for `state` |
 | Meta AI | 4 | +2 for `state` |
-| Google Search | 3 | +2 once for `include.aioverview` and/or `include.paaAioverview`. +2 for each page after the first (up to 10 pages) |
+| Google Search | 3 | +2 once for `include.aioverview` and/or `include.paaAioverview`. +2 for each page after the first (up to 3 pages, or up to 10 with `infiniteScroll` on a phone) |
 | Bing Search | 3 | +2 once for `include.aioverview`. +2 for each page after the first (up to 10 pages) |
 | Google News | 3 | +2 for each page after the first (up to 10 pages) |
 | Google product panel | 1 | None |
@@ -30,7 +30,7 @@ Source: <https://cloro.com/docs/guides/providers> and <https://cloro.com/docs/gu
 Examples:
 
 - Google Search, 3 pages with AI Overview: 3 + 2 + 2 + 2 = 9 credits async.
-- Google Search, 10 pages with AI Overview: 23 credits async.
+- Google Search, 10 pages (on a phone, with `infiniteScroll`) with AI Overview: 23 credits async.
 - Sync ChatGPT with `include.shopping`, 4 products whose offers load and `state`: 5 + 4 × 0.5 + 2 + 2 = 11 credits. With no products: 5 + 2 + 2 = 9 credits.
 
 `include.html` and `include.markdown` are free on all surfaces. A charge can be a decimal, for example 7.5 credits. Read `X-Credits-Charged` (sync) or `creditsCharged` (async) for the exact charge.
