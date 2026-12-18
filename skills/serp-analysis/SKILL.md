@@ -83,7 +83,7 @@ Run the same keyword with a different `device`, `location` or `country`, and com
 
 ## Cost
 
-One keyword with the AI Overview costs 5 credits, sync or async. Each page after the first adds 2. 3 pages with the AI Overview cost 9 credits.
+One keyword with the AI Overview costs 5 credits. Each page after the first adds 2. 3 pages with the AI Overview cost 9 credits.
 
 ## Red flags
 

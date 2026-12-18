@@ -25,7 +25,7 @@ Source: <https://cloro.com/docs/guides/providers> and <https://cloro.com/docs/gu
 | Google product panel | 1 | None |
 | Google redirect link (`/v1/monitor/google/goto`) | 0 | For paying customers |
 
-**Sync and async cost the same.** A sync request to `/v1/monitor/*` costs the same as an async or batch task.
+A sync request to `/v1/monitor/*` costs the same as an async or batch task.
 
 Examples:
 

@@ -49,4 +49,4 @@ All countries except `CN` and `RU`, where Meta's services are blocked. Where Met
 
 ## Cost
 
-4 credits, sync or async. `state` adds +2.
+4 credits. `state` adds +2.

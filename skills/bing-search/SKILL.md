@@ -63,7 +63,7 @@ The fields have the same names and shapes as the Google Search fields. Code that
 
 ## Cost
 
-3 credits, sync or async. Each page after the first adds +2. `include.aioverview` adds +2. cloro charges the +2 also when Bing shows no AI summary. `include.html` is free.
+3 credits. Each page after the first adds +2. `include.aioverview` adds +2. cloro charges the +2 also when Bing shows no AI summary. `include.html` is free.
 
 ## Red flags
 

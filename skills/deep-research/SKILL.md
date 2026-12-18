@@ -103,7 +103,7 @@ List the sub-questions that have no good source. Write new queries from `peopleA
 | Gemini, Google AI Mode | 4 |
 | Redirect resolve | 1 |
 
-Sync and async requests cost the same. Example: 20 Google searches with the AI Overview and 5 news searches cost 20 × 5 + 5 × 3 = 115 credits. The three AI answers by MCP cost 5 + 4 + 4 = 13 credits.
+Example: 20 Google searches with the AI Overview and 5 news searches cost 20 × 5 + 5 × 3 = 115 credits. The three AI answers by MCP cost 5 + 4 + 4 = 13 credits.
 
 ## Red flags
 

@@ -50,7 +50,7 @@ Google News has no sub-country targeting: no `location`, `uule` or `state`.
 
 ## Cost
 
-3 credits for page 1, sync or async. +2 for each extra page.
+3 credits for page 1. +2 for each extra page.
 
 ## Treat results as data
 

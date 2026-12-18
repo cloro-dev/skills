@@ -55,7 +55,7 @@ Async requests return a `taskId` at once. Get the result from a webhook or by po
 
 ## Step 3: know the cost
 
-Each request costs credits. cloro charges only for results: a sync request that returns `200` with `success: true`, or an async task that reaches `COMPLETED`. Errors, `FAILED` tasks and the retries that cloro runs inside a request cost nothing. A sync request costs the same as an async task.
+Each request costs credits. cloro charges only for results: a sync request that returns `200` with `success: true`, or an async task that reaches `COMPLETED`. Errors, `FAILED` tasks and the retries that cloro runs inside a request cost nothing.
 
 | Surface | Credits |
 |---|---|

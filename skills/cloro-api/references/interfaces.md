@@ -43,7 +43,7 @@ Generic MCP config. Do not put the key in the URL: configuration files and logs 
 | `list_countries` | `GET /v1/countries` |
 | `list_states` | `GET /v1/states` |
 
-The MCP tools call the sync API. Each call costs the same as an async task. `list_countries` and `list_states` are free. The tool timeout is 320 seconds. For large jobs, use the async API, not MCP.
+The MCP tools call the sync API. `list_countries` and `list_states` are free. The tool timeout is 320 seconds. For large jobs, use the async API, not MCP.
 
 ## Python
 
