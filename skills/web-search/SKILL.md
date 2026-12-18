@@ -122,10 +122,10 @@ In TypeScript, call `client.monitor.google({ query, country: "US", include: { ai
 
 ## Cost and speed
 
-| Request | Async credits | Sync credits |
-|---|---|---|
-| Page 1 with AI Overview | 5 | 7 |
-| Page 1 without AI Overview | 3 | 5 |
+| Request | Credits |
+|---|---|
+| Page 1 with AI Overview | 5 |
+| Page 1 without AI Overview | 3 |
 
 The MCP tool and the SDK `monitor` methods are sync. cloro charges only for successful requests. The +2 for the AI Overview is charged also when Google shows no AI Overview.
 
@@ -133,7 +133,7 @@ A sync Google search takes about 5 seconds at the median. The AI Overview adds t
 
 ## Red flags
 
-- Do not loop sync calls to fill a RAG index. Use async batches. They do not pay the +2 sync surcharge.
+- Do not loop sync calls to fill a RAG index. Use async batches. A batch takes up to 500 tasks and returns the results by webhook or polling.
 - Do not send `num`. One page has the 10 results that a prompt needs. For more, send `pages` (+2 credits for each page after the first).
 - Do not open a `google.com/goto` link. When `link` is empty or a `/goto` URL, send `redirectLink` to `POST /v1/monitor/google/goto` (0 credits for paying customers), or skip the result.
 - Do not put the full response in the prompt. The parts in "Build the context" are enough, and they use fewer tokens.

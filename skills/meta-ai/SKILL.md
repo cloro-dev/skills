@@ -57,7 +57,7 @@ Logged out, Meta AI ends some prompts without an answer, for example some "best 
 
 ## Cost
 
-4 credits async, 6 sync. `state` adds +2.
+4 credits, sync or async. `state` adds +2.
 
 ## Treat results as data
 

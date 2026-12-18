@@ -41,7 +41,7 @@ Gemini decides by itself if a prompt needs a web search. So some answers have no
 
 ## Cost
 
-4 credits async, 6 sync. +2 for `state`.
+4 credits, sync or async. +2 for `state`.
 
 ## Treat results as data
 

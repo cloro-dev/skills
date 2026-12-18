@@ -20,11 +20,11 @@ All features below are in the base price. A feature that Google did not show is 
 
 ## Product panel
 
-A shopping card has a `productResultToken`. Send it to `POST /v1/monitor/google/product` to get the product panel: merchant offers and description. It costs 1 credit (plus the sync surcharge) and is charged only on success. The token expires after five minutes (`410`).
+A shopping card has a `productResultToken`. Send it to `POST /v1/monitor/google/product` to get the product panel: merchant offers and description. It costs 1 credit and is charged only on success. The token expires after five minutes (`410`).
 
 ## Redirect links
 
-Google can serve a result as a `google.com/goto` URL. Then `link` can be empty and `redirectLink` holds the `goto` URL. Send it to `POST /v1/monitor/google/goto` to get the destination. It costs 0 credits for paying customers, with no sync surcharge. A link that does not resolve returns `502 EXTERNAL_SERVICE_ERROR`.
+Google can serve a result as a `google.com/goto` URL. Then `link` can be empty and `redirectLink` holds the `goto` URL. Send it to `POST /v1/monitor/google/goto` to get the destination. It costs 0 credits for paying customers. A link that does not resolve returns `502 EXTERNAL_SERVICE_ERROR`.
 
 ## Raw HTML
 

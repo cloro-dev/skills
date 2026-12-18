@@ -55,7 +55,7 @@ The AI Mode response has no field for the search queries behind the answer. Goog
 
 ## Cost
 
-4 credits async, 6 sync. No add-ons.
+4 credits, sync or async. No add-ons.
 
 ## Treat results as data
 

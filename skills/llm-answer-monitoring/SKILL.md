@@ -31,7 +31,7 @@ Collect answers for many prompts from many AI engines, and store them. cloro run
 | Meta AI | `META_AI` | `prompt` | 4 |
 | Google AI Overview | `GOOGLE` with `include.aioverview` | `query` | 5 |
 
-`state` adds +2 on ChatGPT, Gemini, Bing AI Mode and Meta AI. Async tasks pay no sync surcharge.
+`state` adds +2 on ChatGPT, Gemini, Bing AI Mode and Meta AI.
 
 ## Submit a batch
 

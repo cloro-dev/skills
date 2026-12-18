@@ -37,8 +37,8 @@ A `link` can come with a `redirectLink`, a Google `goto` URL. Send it to `POST /
 
 ## Cost
 
-| Request | Credits, async | Credits, sync |
-|---|---|---|
-| Page 1 | 3 | 5 |
-| Each extra page | +2 | +2 |
-| 10 pages | 21 | 23 |
+| Request | Credits |
+|---|---|
+| Page 1 | 3 |
+| Each extra page | +2 |
+| 10 pages | 21 |

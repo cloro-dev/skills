@@ -10,7 +10,7 @@ Source: <https://cloro.com/docs/guides/providers> and <https://cloro.com/docs/gu
 - A request that you send again is a new request. It is charged if it succeeds.
 - A `200` with an empty optional field (`shoppingCards: []`, no `ads`) is a result. It is charged.
 
-## Base cost and add-ons (async)
+## Base cost and add-ons
 
 | Surface | Base | Add-ons |
 |---|---|---|
@@ -23,15 +23,15 @@ Source: <https://cloro.com/docs/guides/providers> and <https://cloro.com/docs/gu
 | Bing Search | 3 | +2 once for `include.aioverview`. +2 for each page after the first (up to 10 pages) |
 | Google News | 3 | +2 for each page after the first (up to 10 pages) |
 | Google product panel | 1 | None |
-| Google redirect link (`/v1/monitor/google/goto`) | 0 | For paying customers. No sync surcharge |
+| Google redirect link (`/v1/monitor/google/goto`) | 0 | For paying customers |
 
-**Sync surcharge:** each sync request to `/v1/monitor/*` adds +2 credits. Async and batch requests do not.
+**Sync and async cost the same.** A sync request to `/v1/monitor/*` costs the same as an async or batch task.
 
 Examples:
 
-- Google Search, 3 pages with AI Overview: 3 + 2 + 2 + 2 = 9 credits async.
-- Google Search, 10 pages (on a phone, with `infiniteScroll`) with AI Overview: 23 credits async.
-- Sync ChatGPT with `include.shopping`, 4 products whose offers load and `state`: 5 + 4 × 0.5 + 2 + 2 = 11 credits. With no products: 5 + 2 + 2 = 9 credits.
+- Google Search, 3 pages with AI Overview: 3 + 2 + 2 + 2 = 9 credits.
+- Google Search, 10 pages (on a phone, with `infiniteScroll`) with AI Overview: 23 credits.
+- ChatGPT with `include.shopping`, 4 products whose offers load and `state`: 5 + 4 × 0.5 + 2 = 9 credits. With no products: 5 + 2 = 7 credits.
 
 `include.html` and `include.markdown` are free on all surfaces. A charge can be a decimal, for example 7.5 credits. Read `X-Credits-Charged` (sync) or `creditsCharged` (async) for the exact charge.
 

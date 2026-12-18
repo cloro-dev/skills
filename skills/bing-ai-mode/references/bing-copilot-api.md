@@ -46,4 +46,4 @@ All countries except `CN`, `KR` and `RU`. `state` targets a US state with `count
 
 ## Cost
 
-4 credits async, 6 sync. `state` adds +2.
+4 credits, sync or async. `state` adds +2.
