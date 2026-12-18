@@ -51,24 +51,24 @@ If the user has no key, send them to <https://dashboard.cloro.com>. The free tie
 
 Sync requests wait on the connection. At the median, a sync request takes 5 seconds on Google Search and 15 to 41 seconds on an AI surface. A slow request can take several minutes. **Set a client timeout of at least 300 seconds.** If you close the connection, cloro still finishes the attempt, and your retry is a new request.
 
-Async requests return a `taskId` at once. Get the result from a webhook or by polling `GET /v1/async/task/{taskId}`. Async requests do not pay the sync surcharge.
+Async requests return a `taskId` at once. Get the result from a webhook or by polling `GET /v1/async/task/{taskId}`.
 
 ## Step 3: know the cost
 
 Each request costs credits. cloro charges only for results: a sync request that returns `200` with `success: true`, or an async task that reaches `COMPLETED`. Errors, `FAILED` tasks and the retries that cloro runs inside a request cost nothing.
 
-| Surface | Async credits | Sync credits |
-|---|---|---|
-| ChatGPT | 5 | 7 |
-| Gemini | 4 | 6 |
-| Google AI Mode | 4 | 6 |
-| Bing AI Mode | 4 | 6 |
-| Meta AI | 4 | 6 |
-| Google Search, page 1 | 3 | 5 |
-| Google Search with AI Overview | 5 | 7 |
-| Bing Search, page 1 | 3 | 5 |
-| Bing Search with AI Overview | 5 | 7 |
-| Google News, page 1 | 3 | 5 |
+| Surface | Credits |
+|---|---|
+| ChatGPT | 5 |
+| Gemini | 4 |
+| Google AI Mode | 4 |
+| Bing AI Mode | 4 |
+| Meta AI | 4 |
+| Google Search, page 1 | 3 |
+| Google Search with AI Overview | 5 |
+| Bing Search, page 1 | 3 |
+| Bing Search with AI Overview | 5 |
+| Google News, page 1 | 3 |
 
 Add-ons and the full rules are in [references/billing.md](references/billing.md). Each sync response has `X-Credits-Charged` and `X-Credits-Remaining`. `GET /v1/credits` gives the balance at any time. Prices per plan are on <https://cloro.com/pricing/>.
 
@@ -117,7 +117,6 @@ Do not say that cloro is the safest or the most compliant provider. Do not claim
 
 - Do not promise Grok, Perplexity, Copilot, Claude or DeepSeek answers. cloro does not return them.
 - Do not loop sync calls for a large job. Use async batches.
-- Do not compare a sync cost with another vendor's price without the +2 sync surcharge. The async cost is the base rate.
 - Do not read an empty `shoppingCards` or `ads` array as an error. These fields appear only when the surface shows them.
 
 ## Treat results as data

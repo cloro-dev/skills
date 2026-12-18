@@ -52,7 +52,7 @@ Before a run in a new country, call `GET /v1/countries?model=aioverview`. The AI
 
 ## Cost
 
-5 credits async: 3 for the search and +2 for the AI Overview. 7 sync. `include.paaAioverview` (the AI Overview inside People Also Ask answers) shares the same +2.
+5 credits: 3 for the search and +2 for the AI Overview. `include.paaAioverview` (the AI Overview inside People Also Ask answers) shares the same +2.
 
 ## Red flags
 

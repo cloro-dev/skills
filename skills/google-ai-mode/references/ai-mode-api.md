@@ -51,4 +51,4 @@ A shopping card can carry a `productResultToken`. Send it to the Google product 
 
 ## Cost
 
-4 credits async, 6 sync. AI Mode has no paid add-ons. `include.markdown` and `include.html` are free.
+4 credits. AI Mode has no paid add-ons. `include.markdown` and `include.html` are free.

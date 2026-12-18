@@ -126,7 +126,7 @@ To measure the effect of the actions, run the same prompts again later. For a sc
 
 ## Cost
 
-Per prompt and run, async: ChatGPT 5, Gemini 4, AI Mode 4, Bing AI Mode 4, Meta AI 4, AI Overview 5. That is 26 credits for all six engines. 20 prompts × 3 runs cost 1,560 credits async. Sync calls and MCP tools add 2 credits each, so one prompt on all six engines by MCP costs 38 credits. The `google-search` calls in step 1 cost 3 credits each async.
+Per prompt and run: ChatGPT 5, Gemini 4, AI Mode 4, Bing AI Mode 4, Meta AI 4, AI Overview 5. That is 26 credits for all six engines. 20 prompts × 3 runs cost 1,560 credits. The `google-search` calls in step 1 cost 3 credits each.
 
 ## Red flags
 

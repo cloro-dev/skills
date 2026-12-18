@@ -64,7 +64,7 @@ Field-by-field notes: [references/features.md](references/features.md).
 
 ## Cost
 
-3 credits for page 1, async. +2 for each extra page. +2 once for the AI Overview. +2 for a sync request. 10 pages (on a phone, with `infiniteScroll`) with AI Overview cost 23 credits async.
+3 credits for page 1. +2 for each extra page. +2 once for the AI Overview. 10 pages (on a phone, with `infiniteScroll`) with AI Overview cost 23 credits.
 
 ## Red flags
 

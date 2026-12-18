@@ -83,7 +83,7 @@ Run the same keyword with a different `device`, `location` or `country`, and com
 
 ## Cost
 
-One keyword with the AI Overview costs 5 credits async or 7 sync. Each page after the first adds 2. The MCP tool is sync. 3 pages with the AI Overview cost 11 credits sync.
+One keyword with the AI Overview costs 5 credits. Each page after the first adds 2. 3 pages with the AI Overview cost 9 credits.
 
 ## Red flags
 

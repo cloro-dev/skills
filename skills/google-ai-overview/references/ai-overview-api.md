@@ -46,10 +46,10 @@ The AI Overview has no field for the search queries behind the answer, because G
 
 ## Cost
 
-| Request | Credits, async | Credits, sync |
-|---|---|---|
-| Google Search with the AI Overview | 5 | 7 |
-| 3 pages with the AI Overview | 9 | 11 |
-| 10 pages with the AI Overview (on a phone, with `infiniteScroll`) | 23 | 25 |
+| Request | Credits |
+|---|---|
+| Google Search with the AI Overview | 5 |
+| 3 pages with the AI Overview | 9 |
+| 10 pages with the AI Overview (on a phone, with `infiniteScroll`) | 23 |
 
 `include.paaAioverview`, the AI Overview inside People Also Ask answers, shares the same +2.

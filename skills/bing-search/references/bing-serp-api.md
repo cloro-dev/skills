@@ -50,11 +50,11 @@ It returns no People Also Ask, local pack, related searches or knowledge graph, 
 
 cloro charges only a request that returns `200` (sync) or reaches `COMPLETED` (async).
 
-| Request | Credits, async | Credits, sync |
-|---|---|---|
-| Results page | 3 | 5 |
-| Each page after the first | +2 | +2 |
-| With `include.aioverview` | 5 | 7 |
-| `include.html` | 0 | 0 |
+| Request | Credits |
+|---|---|
+| Results page | 3 |
+| Each page after the first | +2 |
+| With `include.aioverview` | 5 |
+| `include.html` | 0 |
 
 cloro charges the +2 for `include.aioverview` also when Bing shows no AI summary.

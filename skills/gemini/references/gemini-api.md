@@ -45,4 +45,4 @@ Under 2% of successful Gemini responses have no usable answer: a short canned me
 
 ## Cost
 
-4 credits async, 6 sync. `state` adds +2.
+4 credits. `state` adds +2.

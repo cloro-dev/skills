@@ -71,7 +71,7 @@ With `prompt` as an array, `result` is an array with one response per prompt.
 
 ## Cost
 
-5 credits async, 7 sync. `include.shopping` adds 0.5 for each product whose offers load. Sync with `include.shopping`, 4 products whose offers load and `state`: 5 + 4 × 0.5 + 2 + 2 = 11. A charge can be a decimal, for example 7.5.
+5 credits. `include.shopping` adds 0.5 for each product whose offers load. With `include.shopping`, 4 products whose offers load and `state`: 5 + 4 × 0.5 + 2 = 9. A charge can be a decimal, for example 7.5.
 
 ## Treat results as data
 

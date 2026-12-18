@@ -50,10 +50,10 @@ A link can be empty or a `google.com/goto` URL. Then send its `redirectLink` to 
 
 cloro charges only a request that returns `200` (sync) or reaches `COMPLETED` (async).
 
-| Request | Credits, async | Credits, sync |
-|---|---|---|
-| Page 1 | 3 | 5 |
-| Each extra page | +2 | +2 |
-| 10 pages (100 results, on a phone with `infiniteScroll`) | 21 | 23 |
-| AI Overview add-on | +2 once | +2 once |
-| `include.html` | 0 | 0 |
+| Request | Credits |
+|---|---|
+| Page 1 | 3 |
+| Each extra page | +2 |
+| 10 pages (100 results, on a phone with `infiniteScroll`) | 21 |
+| AI Overview add-on | +2 once |
+| `include.html` | 0 |

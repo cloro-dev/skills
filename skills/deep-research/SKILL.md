@@ -94,16 +94,16 @@ List the sub-questions that have no good source. Write new queries from `peopleA
 
 ## Cost
 
-| Call | Async credits | Sync credits |
-|---|---|---|
-| Google Search, page 1 | 3 | 5 |
-| Google Search with AI Overview | 5 | 7 |
-| Google News, page 1 | 3 | 5 |
-| ChatGPT | 5 | 7 |
-| Gemini, Google AI Mode | 4 | 6 |
-| Redirect resolve | 1 | 1 |
+| Call | Credits |
+|---|---|
+| Google Search, page 1 | 3 |
+| Google Search with AI Overview | 5 |
+| Google News, page 1 | 3 |
+| ChatGPT | 5 |
+| Gemini, Google AI Mode | 4 |
+| Redirect resolve | 1 |
 
-Example: 20 Google searches with the AI Overview and 5 news searches, async, cost 20 × 5 + 5 × 3 = 115 credits. The three AI answers by MCP cost 7 + 6 + 6 = 19 credits. MCP tools are sync.
+Example: 20 Google searches with the AI Overview and 5 news searches cost 20 × 5 + 5 × 3 = 115 credits. The three AI answers by MCP cost 5 + 4 + 4 = 13 credits.
 
 ## Red flags
 
